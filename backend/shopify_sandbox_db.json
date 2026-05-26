@@ -1,0 +1,1596 @@
+{
+  "stores": [
+    {
+      "id": "00000000-0000-0000-0000-000000000000",
+      "shopify_domain": "zee-ai-0bcob6pl.myshopify.com",
+      "store_name": "Zee Ai",
+      "email": "nisar.almani@gmail.com",
+      "status": "connected",
+      "created_at": "2026-05-24T21:56:42.807Z",
+      "updated_at": "2026-05-24T21:56:42.807Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000000",
+      "shopify_domain": "sandbox-lifestyle.myshopify.com",
+      "store_name": "Aura Lifestyle Sandbox",
+      "email": "demo@myshopify.com",
+      "status": "connected",
+      "created_at": "2026-05-26T11:08:50.783Z",
+      "updated_at": "2026-05-26T11:19:23.562Z"
+    }
+  ],
+  "shopify_tokens": [
+    {
+      "id": "token_yet2sqjh8",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "access_token": "shpat_mockAccessTokenForLocalTesting",
+      "refresh_token": "shprt_365bd3b0d7036186d609c83c670a86b5",
+      "expires_in": 3598,
+      "expires_at": "2026-05-24T22:56:40.336Z",
+      "scopes": "read_products",
+      "created_at": "2026-05-24T21:56:42.814Z",
+      "updated_at": "2026-05-26T11:19:23.571Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_lns6jhmyk",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "mock_prod_1",
+      "title": "Aura Minimalist Ceramic Vase",
+      "description": "A hand-thrown terracotta ceramic vase with unique ribbed textures and matte off-white glaze. Crafted sustainably for premium spaces.",
+      "price": 89,
+      "inventory_quantity": 45,
+      "product_url": "https://sandbox-lifestyle.myshopify.com/products/aura-ceramic-vase",
+      "status": "active",
+      "created_at": "2026-05-24T22:04:57.041Z",
+      "updated_at": "2026-05-26T11:19:23.579Z"
+    },
+    {
+      "id": "prod_9ppiti3hi",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "mock_prod_2",
+      "title": "Zen Ergonomic Office Chair",
+      "description": "Elevate your office space with fully adjustable premium leather lumbar support and high-density memory cushions.",
+      "price": 349.99,
+      "inventory_quantity": 12,
+      "product_url": "https://sandbox-lifestyle.myshopify.com/products/zen-office-chair",
+      "status": "active",
+      "created_at": "2026-05-24T22:04:57.076Z",
+      "updated_at": "2026-05-26T11:19:23.621Z"
+    },
+    {
+      "id": "prod_23ciwzj7w",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "mock_prod_3",
+      "title": "HyperCharge 100W Power Bank",
+      "description": "Super-compact 100W Power Bank equipped with smart power allocation and fast charge. Power up your laptop, phone, and tablet.",
+      "price": 59.99,
+      "inventory_quantity": 120,
+      "product_url": "https://sandbox-lifestyle.myshopify.com/products/hypercharge-powerbank",
+      "status": "active",
+      "created_at": "2026-05-24T22:04:57.100Z",
+      "updated_at": "2026-05-26T11:19:23.652Z"
+    },
+    {
+      "id": "prod_rtbpb7m7n",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_ly51t7qov",
+      "title": "The Multi-location Snowboard",
+      "description": "",
+      "handle": "the-multi-location-snowboard",
+      "price": 729.95,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/the-multi-location-snowboard",
+      "status": "active",
+      "synced_at": "2026-05-25T09:19:21.086Z",
+      "created_at": "2026-05-25T09:19:21.129Z",
+      "updated_at": "2026-05-25T09:19:21.129Z"
+    },
+    {
+      "id": "prod_ug2hnj1gk",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_y1iu1vnwq",
+      "title": "Pixelated character reviewing a clipboard with a questioning expression with a bright green Blue background.",
+      "description": "",
+      "handle": "pixelated character reviewing a clipboard with a questioning expression with a bright green-blue background.",
+      "price": 0,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/pixelated character reviewing a clipboard with a questioning expression with a bright green-blue background.",
+      "status": "active",
+      "synced_at": "2026-05-25T09:19:21.086Z",
+      "created_at": "2026-05-25T09:19:21.179Z",
+      "updated_at": "2026-05-25T09:19:21.179Z"
+    },
+    {
+      "id": "prod_fty821xsb",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_m8a96pxc5",
+      "title": "The bottom view is a pattern of many pixel characters with a bright green Blue background.,false,,,,,,lb,,,,,,active",
+      "description": "",
+      "handle": "The bottom view is a pattern of many pixel characters with a bright green-blue background.,false,,,,,,lb,,,,,,active",
+      "price": 0,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/The bottom view is a pattern of many pixel characters with a bright green-blue background.,false,,,,,,lb,,,,,,active",
+      "status": "active",
+      "synced_at": "2026-05-25T09:19:21.086Z",
+      "created_at": "2026-05-25T09:19:21.196Z",
+      "updated_at": "2026-05-25T09:19:21.196Z"
+    },
+    {
+      "id": "prod_zbu254f3z",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_2x8a4199s",
+      "title": "The Multi-managed Snowboard",
+      "description": "",
+      "handle": "the-multi-managed-snowboard",
+      "price": 629.95,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/the-multi-managed-snowboard",
+      "status": "active",
+      "synced_at": "2026-05-25T09:19:21.087Z",
+      "created_at": "2026-05-25T09:19:21.215Z",
+      "updated_at": "2026-05-25T09:19:21.215Z"
+    },
+    {
+      "id": "prod_o4yrdxv3w",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_2t15783lm",
+      "title": "and surrounded by black outlined",
+      "description": "",
+      "handle": "in black. The bottom view shows a black box character with an H pointing",
+      "price": 0,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/in black. The bottom view shows a black box character with an H pointing",
+      "status": "active",
+      "synced_at": "2026-05-25T09:19:21.087Z",
+      "created_at": "2026-05-25T09:19:21.251Z",
+      "updated_at": "2026-05-25T09:19:21.251Z"
+    },
+    {
+      "id": "prod_mu212skhr",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_0eonvbr5q",
+      "title": "Illustrative elements.,false,,,,159.0cm,,lb,,,,,,active",
+      "description": "",
+      "handle": "illustrative elements.,false,,,,159.0cm,,lb,,,,,,active",
+      "price": 0,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/illustrative elements.,false,,,,159.0cm,,lb,,,,,,active",
+      "status": "active",
+      "synced_at": "2026-05-25T09:19:21.087Z",
+      "created_at": "2026-05-25T09:19:21.266Z",
+      "updated_at": "2026-05-25T09:19:21.266Z"
+    },
+    {
+      "id": "prod_kb82yzcgs",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_sbkv48awf",
+      "title": "The 3p Fulfilled Snowboard",
+      "description": "",
+      "handle": "the-3p-fulfilled-snowboard",
+      "price": 2629.95,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/the-3p-fulfilled-snowboard",
+      "status": "active",
+      "synced_at": "2026-05-25T09:19:21.087Z",
+      "created_at": "2026-05-25T09:19:21.279Z",
+      "updated_at": "2026-05-25T09:19:21.279Z"
+    },
+    {
+      "id": "prod_tm3q44zua",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_6ef46vjd1",
+      "title": "centred hexagonal logo for Hydrogen.,false,,,,,,lb,,,,,,active",
+      "description": "",
+      "handle": "shows a small",
+      "price": 0,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/shows a small",
+      "status": "active",
+      "synced_at": "2026-05-25T09:19:21.087Z",
+      "created_at": "2026-05-25T09:19:21.317Z",
+      "updated_at": "2026-05-25T09:19:21.317Z"
+    },
+    {
+      "id": "prod_g5vtls9ux",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_6bpglou6o",
+      "title": "The Collection Snowboard: Oxygen",
+      "description": "",
+      "handle": "the-collection-snowboard-oxygen",
+      "price": 1025,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/the-collection-snowboard-oxygen",
+      "status": "active",
+      "synced_at": "2026-05-25T09:19:21.088Z",
+      "created_at": "2026-05-25T09:19:21.327Z",
+      "updated_at": "2026-05-25T09:19:21.327Z"
+    },
+    {
+      "id": "prod_3a5xhxmcx",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_tk9f0y96z",
+      "title": "The Collection Snowboard: Liquid",
+      "description": "",
+      "handle": "the-collection-snowboard-liquid",
+      "price": 749.95,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/the-collection-snowboard-liquid",
+      "status": "active",
+      "synced_at": "2026-05-25T09:19:21.088Z",
+      "created_at": "2026-05-25T09:19:21.370Z",
+      "updated_at": "2026-05-25T09:19:21.370Z"
+    },
+    {
+      "id": "prod_an3hjnqv6",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_a6w7nsmtk",
+      "title": "Square Neck Sleeveless Low Cut Sling Backless Criss Mini Dress",
+      "description": "<p><strong>Square Neck Sleeveless Low Cut Sling Backless Criss Mini Dress</strong></p><p>Blending comfort with contemporary fashion appeal, the Square Neck Sleeveless Low Cut Sling Backless Criss Mini Dress offers an effortlessly stylish everyday look.</p><ul><li><strong>Suitable for seasonal layering</strong></li><li><strong>Lightweight comfortable feel</strong></li><li><strong>Comfort-focused construction</strong></li><li><strong>Stylish casual appeal</strong></li></ul><p>Perfect for casual outings, travel, weekend wear, and daily styling.</p><p>Works effortlessly with jeans, joggers, skirts, shorts, or layered pieces.</p><p><strong>Specifications:</strong></p><ul><li><strong>Material:</strong> Premium breathable fabric blend</li><li><strong>Fit:</strong> Comfort Fit</li><li><strong>Occasion:</strong> Weekend Styling</li><li><strong>Season:</strong> Autumn & Winter</li></ul>",
+      "handle": "princessace-0415lc-01204",
+      "price": 40.45,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/princessace-0415lc-01204",
+      "status": "active",
+      "synced_at": "2026-05-26T11:24:49.399Z",
+      "created_at": "2026-05-26T11:24:49.472Z",
+      "updated_at": "2026-05-26T11:24:49.472Z"
+    },
+    {
+      "id": "prod_3hfsgsatk",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_0qjn87y1r",
+      "title": "Elegant Off Shoulder Solid Color Long Sleeve Party Mini Dress",
+      "description": "<p><strong>Elegant Off Shoulder Solid Color Long Sleeve Party Mini Dress</strong></p><p>The Elegant Off Shoulder Solid Color Long Sleeve Party Mini Dress delivers a polished casual aesthetic perfect for seasonal outfits and modern styling.</p><ul><li><strong>Minimalist contemporary design</strong></li><li><strong>Soft breathable fabric blend</strong></li><li><strong>Fashion-forward silhouette</strong></li><li><strong>Lightweight comfortable feel</strong></li></ul><p>Works effortlessly with jeans, joggers, skirts, shorts, or layered pieces.</p><p>Pair it with denim and sneakers for a relaxed everyday outfit.</p><p><strong>Specifications:</strong></p><ul><li><strong>Material:</strong> Premium breathable fabric blend</li><li><strong>Fit:</strong> Oversized Fit</li><li><strong>Occasion:</strong> Daily Wear</li><li><strong>Season:</strong> Spring & Summer</li></ul>",
+      "handle": "princessace-0415lc-01202",
+      "price": 39.96,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/princessace-0415lc-01202",
+      "status": "active",
+      "synced_at": "2026-05-26T11:24:49.406Z",
+      "created_at": "2026-05-26T11:24:49.626Z",
+      "updated_at": "2026-05-26T11:24:49.626Z"
+    },
+    {
+      "id": "prod_gqp3flyov",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_6z2z41ejz",
+      "title": "Lace Floral See Through Irregular Hem Long Flare Mini Dress",
+      "description": "<p><strong>Lace Floral See Through Irregular Hem Long Flare Mini Dress</strong></p><p>Refresh your wardrobe with the Lace Floral See Through Irregular Hem Long Flare Mini Dress, crafted for trend-inspired fashion and comfortable all-day wear.</p><ul><li><strong>Soft breathable fabric blend</strong></li><li><strong>Stylish casual appeal</strong></li><li><strong>Suitable for seasonal layering</strong></li><li><strong>Lightweight comfortable feel</strong></li></ul><p>Combine it with minimalist footwear for a polished casual appearance.</p><p>Style it with layered accessories and outerwear for a modern seasonal look.</p><p><strong>Specifications:</strong></p><ul><li><strong>Material:</strong> Premium breathable fabric blend</li><li><strong>Fit:</strong> Regular Fit</li><li><strong>Occasion:</strong> Streetwear</li><li><strong>Season:</strong> Spring & Summer</li></ul>",
+      "handle": "princessace-0415lc-01201",
+      "price": 40.93,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/princessace-0415lc-01201",
+      "status": "active",
+      "synced_at": "2026-05-26T11:24:49.413Z",
+      "created_at": "2026-05-26T11:24:49.764Z",
+      "updated_at": "2026-05-26T11:24:49.764Z"
+    },
+    {
+      "id": "prod_6zoa2w4sm",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_ziwld9vg5",
+      "title": "Strapless Off Shoulder Tube Summer Sexy Ruched Irregular Mini Dress",
+      "description": "<p><strong>Strapless Off Shoulder Tube Summer Sexy Ruched Irregular Mini Dress</strong></p><p>Refresh your wardrobe with the Strapless Off Shoulder Tube Summer Sexy Ruched Irregular Mini Dress, crafted for trend-inspired fashion and comfortable all-day wear.</p><ul><li><strong>Relaxed wearable fit</strong></li><li><strong>Soft breathable fabric blend</strong></li><li><strong>Minimalist contemporary design</strong></li><li><strong>Stylish casual appeal</strong></li></ul><p>Style it with layered accessories and outerwear for a modern seasonal look.</p><p>Combine it with minimalist footwear for a polished casual appearance.</p><p><strong>Specifications:</strong></p><ul><li><strong>Material:</strong> Premium breathable fabric blend</li><li><strong>Fit:</strong> Comfort Fit</li><li><strong>Occasion:</strong> Streetwear</li><li><strong>Season:</strong> Spring & Summer</li></ul>",
+      "handle": "princessace-0415lc-01200",
+      "price": 40.92,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/princessace-0415lc-01200",
+      "status": "active",
+      "synced_at": "2026-05-26T11:24:49.415Z",
+      "created_at": "2026-05-26T11:24:49.970Z",
+      "updated_at": "2026-05-26T11:24:49.970Z"
+    },
+    {
+      "id": "prod_hu0fcx2mq",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_1w9cizlt7",
+      "title": "Off Shoulder Ruched Fashion Long Sleeve Irregular Neck Mini Dress",
+      "description": "<p><strong>Off Shoulder Ruched Fashion Long Sleeve Irregular Neck Mini Dress</strong></p><p>The Off Shoulder Ruched Fashion Long Sleeve Irregular Neck Mini Dress combines stylish modern fashion with everyday comfort, creating a versatile piece for effortless wear.</p><ul><li><strong>Stylish casual appeal</strong></li><li><strong>Lightweight comfortable feel</strong></li><li><strong>Comfort-focused construction</strong></li><li><strong>Relaxed wearable fit</strong></li></ul><p>Style it with layered accessories and outerwear for a modern seasonal look.</p><p>Combine it with minimalist footwear for a polished casual appearance.</p><p><strong>Specifications:</strong></p><ul><li><strong>Material:</strong> Premium breathable fabric blend</li><li><strong>Fit:</strong> Regular Fit</li><li><strong>Occasion:</strong> Streetwear</li><li><strong>Season:</strong> Autumn & Winter</li></ul>",
+      "handle": "princessace-0415lc-01199",
+      "price": 40.91,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/princessace-0415lc-01199",
+      "status": "active",
+      "synced_at": "2026-05-26T11:24:49.422Z",
+      "created_at": "2026-05-26T11:24:50.114Z",
+      "updated_at": "2026-05-26T11:24:50.114Z"
+    },
+    {
+      "id": "prod_wgor92wep",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_u5dtrmsvc",
+      "title": "Flower Patchwork Sexy Halter Backless Off Shoulder Hollow Mini Dress",
+      "description": "<p><strong>Flower Patchwork Sexy Halter Backless Off Shoulder Hollow Mini Dress</strong></p><p>The Flower Patchwork Sexy Halter Backless Off Shoulder Hollow Mini Dress delivers a polished casual aesthetic perfect for seasonal outfits and modern styling.</p><ul><li><strong>Minimalist contemporary design</strong></li><li><strong>Lightweight comfortable feel</strong></li><li><strong>Easy everyday outfit pairing</strong></li><li><strong>Soft breathable fabric blend</strong></li></ul><p>Works effortlessly with jeans, joggers, skirts, shorts, or layered pieces.</p><p>Style it with layered accessories and outerwear for a modern seasonal look.</p><p><strong>Specifications:</strong></p><ul><li><strong>Material:</strong> Premium breathable fabric blend</li><li><strong>Fit:</strong> Regular Fit</li><li><strong>Occasion:</strong> Casual Wear</li><li><strong>Season:</strong> Autumn & Winter</li></ul>",
+      "handle": "princessace-0415lc-01197",
+      "price": 40.45,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/princessace-0415lc-01197",
+      "status": "active",
+      "synced_at": "2026-05-26T11:24:49.427Z",
+      "created_at": "2026-05-26T11:24:50.303Z",
+      "updated_at": "2026-05-26T11:24:50.303Z"
+    },
+    {
+      "id": "prod_6crfngfmy",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_orwgsvevx",
+      "title": "Mesh See Through Ruffles Summer Party Clubwear Mini Dress",
+      "description": "<p><strong>Mesh See Through Ruffles Summer Party Clubwear Mini Dress</strong></p><p>Refresh your wardrobe with the Mesh See Through Ruffles Summer Party Clubwear Mini Dress, crafted for trend-inspired fashion and comfortable all-day wear.</p><ul><li><strong>Relaxed wearable fit</strong></li><li><strong>Minimalist contemporary design</strong></li><li><strong>Lightweight comfortable feel</strong></li><li><strong>Suitable for seasonal layering</strong></li></ul><p>Works effortlessly with jeans, joggers, skirts, shorts, or layered pieces.</p><p>Combine it with minimalist footwear for a polished casual appearance.</p><p><strong>Specifications:</strong></p><ul><li><strong>Material:</strong> Premium breathable fabric blend</li><li><strong>Fit:</strong> Regular Fit</li><li><strong>Occasion:</strong> Casual Wear</li><li><strong>Season:</strong> Autumn & Winter</li></ul>",
+      "handle": "princessace-0415lc-01193",
+      "price": 40.92,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/princessace-0415lc-01193",
+      "status": "active",
+      "synced_at": "2026-05-26T11:24:49.430Z",
+      "created_at": "2026-05-26T11:24:50.470Z",
+      "updated_at": "2026-05-26T11:24:50.470Z"
+    },
+    {
+      "id": "prod_h0sz1zyhs",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_product_id": "prod_csv_64equ89s2",
+      "title": "Strapless Backless Irregular Hem Pleated Solid Mini Dress",
+      "description": "<p><strong>Strapless Backless Irregular Hem Pleated Solid Mini Dress</strong></p><p>Blending comfort with contemporary fashion appeal, the Strapless Backless Irregular Hem Pleated Solid Mini Dress offers an effortlessly stylish everyday look.</p><ul><li><strong>Easy everyday outfit pairing</strong></li><li><strong>Lightweight comfortable feel</strong></li><li><strong>Minimalist contemporary design</strong></li><li><strong>Soft breathable fabric blend</strong></li></ul><p>Perfect for casual outings, travel, weekend wear, and daily styling.</p><p>Combine it with minimalist footwear for a polished casual appearance.</p><p><strong>Specifications:</strong></p><ul><li><strong>Material:</strong> Premium breathable fabric blend</li><li><strong>Fit:</strong> Relaxed Fit</li><li><strong>Occasion:</strong> Casual Wear</li><li><strong>Season:</strong> All-Season</li></ul>",
+      "handle": "princessace-0415lc-01192",
+      "price": 40.91,
+      "currency": "USD",
+      "inventory_quantity": 0,
+      "product_url": "https://zee-ai-0bcob6pl.myshopify.com/products/princessace-0415lc-01192",
+      "status": "active",
+      "synced_at": "2026-05-26T11:24:49.433Z",
+      "created_at": "2026-05-26T11:24:50.653Z",
+      "updated_at": "2026-05-26T11:24:50.653Z"
+    }
+  ],
+  "collections": [
+    {
+      "id": "col_3a1sup5bf",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_collection_id": "col_homedecor",
+      "title": "Home Decor",
+      "handle": "home-decor",
+      "created_at": "2026-05-24T22:04:57.066Z",
+      "updated_at": "2026-05-26T11:19:23.612Z"
+    },
+    {
+      "id": "col_fz64vgyq9",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_collection_id": "col_furniture",
+      "title": "Furniture",
+      "handle": "furniture",
+      "created_at": "2026-05-24T22:04:57.093Z",
+      "updated_at": "2026-05-26T11:19:23.642Z"
+    },
+    {
+      "id": "col_cupipyv8f",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "shopify_collection_id": "col_techessentials",
+      "title": "Tech Essentials",
+      "handle": "tech-essentials",
+      "created_at": "2026-05-24T22:04:57.108Z",
+      "updated_at": "2026-05-26T11:19:23.673Z"
+    }
+  ],
+  "products_collections": [
+    {
+      "product_id": "prod_lns6jhmyk",
+      "collection_id": "col_3a1sup5bf"
+    },
+    {
+      "product_id": "prod_9ppiti3hi",
+      "collection_id": "col_fz64vgyq9"
+    },
+    {
+      "product_id": "prod_23ciwzj7w",
+      "collection_id": "col_cupipyv8f"
+    }
+  ],
+  "product_images": [
+    {
+      "id": "img_2as1ocb8w",
+      "product_id": "prod_rtbpb7m7n",
+      "shopify_image_id": "img_csv_phq0l6kt7",
+      "image_url": "https://cdn.shopify.com/s/files/1/0997/3409/4133/files/Main_0a4e9096-021a-4c1e-8750-24b233166a12.jpg?v=1776939122",
+      "position": 1,
+      "created_at": "2026-05-25T09:19:21.166Z"
+    },
+    {
+      "id": "img_aqu7sck93",
+      "product_id": "prod_zbu254f3z",
+      "shopify_image_id": "img_csv_45rb0umgu",
+      "image_url": "https://cdn.shopify.com/s/files/1/0997/3409/4133/files/Main_9129b69a-0c7b-4f66-b6cf-c4222f18028a.jpg?v=1776939123",
+      "position": 1,
+      "created_at": "2026-05-25T09:19:21.233Z"
+    },
+    {
+      "id": "img_mcbw0sqgi",
+      "product_id": "prod_kb82yzcgs",
+      "shopify_image_id": "img_csv_ial97ud5q",
+      "image_url": "https://cdn.shopify.com/s/files/1/0997/3409/4133/files/Main_b9e0da7f-db89-4d41-83f0-7f417b02831d.jpg?v=1776939123",
+      "position": 1,
+      "created_at": "2026-05-25T09:19:21.303Z"
+    },
+    {
+      "id": "img_irwfizoqh",
+      "product_id": "prod_g5vtls9ux",
+      "shopify_image_id": "img_csv_b4u6axd9b",
+      "image_url": "https://cdn.shopify.com/s/files/1/0997/3409/4133/files/Main_d624f226-0a89-4fe1-b333-0d1548b43c06.jpg?v=1776939123",
+      "position": 1,
+      "created_at": "2026-05-25T09:19:21.354Z"
+    },
+    {
+      "id": "img_xyj6wkc1w",
+      "product_id": "prod_3a5xhxmcx",
+      "shopify_image_id": "img_csv_kglcaurak",
+      "image_url": "https://cdn.shopify.com/s/files/1/0997/3409/4133/files/Main_b13ad453-477c-4ed1-9b43-81f3345adfd6.jpg?v=1776939124",
+      "position": 1,
+      "created_at": "2026-05-25T09:19:21.403Z"
+    },
+    {
+      "id": "img_rxrmm7i1k",
+      "product_id": "prod_lns6jhmyk",
+      "shopify_image_id": "img-v1",
+      "image_url": "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?q=80&w=600&auto=format&fit=crop",
+      "position": 1,
+      "created_at": "2026-05-26T11:19:23.596Z"
+    },
+    {
+      "id": "img_qocwau6td",
+      "product_id": "prod_lns6jhmyk",
+      "shopify_image_id": "img-v2",
+      "image_url": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?q=80&w=600&auto=format&fit=crop",
+      "position": 2,
+      "created_at": "2026-05-26T11:19:23.601Z"
+    },
+    {
+      "id": "img_fbn7688b4",
+      "product_id": "prod_9ppiti3hi",
+      "shopify_image_id": "img-c1",
+      "image_url": "https://images.unsplash.com/photo-1505797149-43b0069ec26b?q=80&w=600&auto=format&fit=crop",
+      "position": 1,
+      "created_at": "2026-05-26T11:19:23.634Z"
+    },
+    {
+      "id": "img_wqjtrks8e",
+      "product_id": "prod_23ciwzj7w",
+      "shopify_image_id": "img-p1",
+      "image_url": "https://images.unsplash.com/photo-1609592424109-dd235b01ba90?q=80&w=600&auto=format&fit=crop",
+      "position": 1,
+      "created_at": "2026-05-26T11:19:23.665Z"
+    },
+    {
+      "id": "img_f8t9ski4l",
+      "product_id": "prod_an3hjnqv6",
+      "shopify_image_id": "img_csv_emzxqg88y",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/square-neck-sleeveless-low-cut-sling-backless-criss-mini-dress-brown-s-715.webp?v=1735143630",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:49.534Z"
+    },
+    {
+      "id": "img_1tf2l1wtq",
+      "product_id": "prod_an3hjnqv6",
+      "shopify_image_id": "img_csv_o6u58n0im",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/square-neck-sleeveless-low-cut-sling-backless-criss-mini-dress-brown-s-715.webp?v=1735143630",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:49.545Z"
+    },
+    {
+      "id": "img_r3n8ur3aq",
+      "product_id": "prod_an3hjnqv6",
+      "shopify_image_id": "img_csv_kl7apd4xt",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/square-neck-sleeveless-low-cut-sling-backless-criss-mini-dress-brown-s-715.webp?v=1735143630",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:49.549Z"
+    },
+    {
+      "id": "img_bi3d0jopu",
+      "product_id": "prod_an3hjnqv6",
+      "shopify_image_id": "img_csv_56dwo0ibp",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/square-neck-sleeveless-low-cut-sling-backless-criss-mini-dress-brown-s-715.webp?v=1735143630",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:49.559Z"
+    },
+    {
+      "id": "img_4md1praw6",
+      "product_id": "prod_an3hjnqv6",
+      "shopify_image_id": "img_csv_wosgf709p",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/square-neck-sleeveless-low-cut-sling-backless-criss-mini-dress-159.webp?v=1735143598",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:49.564Z"
+    },
+    {
+      "id": "img_taalf1ok5",
+      "product_id": "prod_an3hjnqv6",
+      "shopify_image_id": "img_csv_2s4c4fztl",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/square-neck-sleeveless-low-cut-sling-backless-criss-mini-dress-843.webp?v=1735143604",
+      "position": 2,
+      "created_at": "2026-05-26T11:24:49.574Z"
+    },
+    {
+      "id": "img_lovbawky3",
+      "product_id": "prod_an3hjnqv6",
+      "shopify_image_id": "img_csv_84nwqwoqh",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/square-neck-sleeveless-low-cut-sling-backless-criss-mini-dress-887.webp?v=1735143610",
+      "position": 3,
+      "created_at": "2026-05-26T11:24:49.581Z"
+    },
+    {
+      "id": "img_hktlnoamk",
+      "product_id": "prod_an3hjnqv6",
+      "shopify_image_id": "img_csv_7xyqf0uxg",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/square-neck-sleeveless-low-cut-sling-backless-criss-mini-dress-152.webp?v=1735143615",
+      "position": 4,
+      "created_at": "2026-05-26T11:24:49.587Z"
+    },
+    {
+      "id": "img_ux2zh0c1e",
+      "product_id": "prod_an3hjnqv6",
+      "shopify_image_id": "img_csv_4t2qtgek0",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/square-neck-sleeveless-low-cut-sling-backless-criss-mini-dress-102.webp?v=1735143620",
+      "position": 5,
+      "created_at": "2026-05-26T11:24:49.593Z"
+    },
+    {
+      "id": "img_a753g3w0a",
+      "product_id": "prod_an3hjnqv6",
+      "shopify_image_id": "img_csv_ogg8bn9md",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/square-neck-sleeveless-low-cut-sling-backless-criss-mini-dress-800.webp?v=1735143625",
+      "position": 6,
+      "created_at": "2026-05-26T11:24:49.599Z"
+    },
+    {
+      "id": "img_hng09lln3",
+      "product_id": "prod_3hfsgsatk",
+      "shopify_image_id": "img_csv_rw6aciu2g",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/elegant-off-shoulder-solid-color-long-sleeve-party-mini-dress-black-s-257.webp?v=1735143496",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:49.665Z"
+    },
+    {
+      "id": "img_8uvxhx93q",
+      "product_id": "prod_3hfsgsatk",
+      "shopify_image_id": "img_csv_mfb1pqhu1",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/elegant-off-shoulder-solid-color-long-sleeve-party-mini-dress-black-s-257.webp?v=1735143496",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:49.677Z"
+    },
+    {
+      "id": "img_mn59we3kh",
+      "product_id": "prod_3hfsgsatk",
+      "shopify_image_id": "img_csv_2yiwyy3fq",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/elegant-off-shoulder-solid-color-long-sleeve-party-mini-dress-black-s-257.webp?v=1735143496",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:49.690Z"
+    },
+    {
+      "id": "img_wo53oygwl",
+      "product_id": "prod_3hfsgsatk",
+      "shopify_image_id": "img_csv_hmp0cea6i",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/elegant-off-shoulder-solid-color-long-sleeve-party-mini-dress-394.webp?v=1735143502",
+      "position": 2,
+      "created_at": "2026-05-26T11:24:49.695Z"
+    },
+    {
+      "id": "img_r427n6xwk",
+      "product_id": "prod_3hfsgsatk",
+      "shopify_image_id": "img_csv_rqs22uy7z",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/elegant-off-shoulder-solid-color-long-sleeve-party-mini-dress-494.webp?v=1735143507",
+      "position": 3,
+      "created_at": "2026-05-26T11:24:49.701Z"
+    },
+    {
+      "id": "img_eadyyerr4",
+      "product_id": "prod_3hfsgsatk",
+      "shopify_image_id": "img_csv_oxorzetzb",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/elegant-off-shoulder-solid-color-long-sleeve-party-mini-dress-958.webp?v=1735143513",
+      "position": 4,
+      "created_at": "2026-05-26T11:24:49.710Z"
+    },
+    {
+      "id": "img_wsf8488sd",
+      "product_id": "prod_3hfsgsatk",
+      "shopify_image_id": "img_csv_zo54z46yu",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/elegant-off-shoulder-solid-color-long-sleeve-party-mini-dress-710.webp?v=1735143518",
+      "position": 5,
+      "created_at": "2026-05-26T11:24:49.716Z"
+    },
+    {
+      "id": "img_uuzg85k6u",
+      "product_id": "prod_3hfsgsatk",
+      "shopify_image_id": "img_csv_lgp68q3cb",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/elegant-off-shoulder-solid-color-long-sleeve-party-mini-dress-561.webp?v=1735143523",
+      "position": 6,
+      "created_at": "2026-05-26T11:24:49.726Z"
+    },
+    {
+      "id": "img_ene0lk911",
+      "product_id": "prod_gqp3flyov",
+      "shopify_image_id": "img_csv_lsrlk4hvs",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/lace-floral-see-through-irregular-hem-long-flare-mini-dress-pink-s-130.webp?v=1735143482",
+      "position": 6,
+      "created_at": "2026-05-26T11:24:49.823Z"
+    },
+    {
+      "id": "img_kzitpm7dh",
+      "product_id": "prod_gqp3flyov",
+      "shopify_image_id": "img_csv_nouu3j7n3",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/lace-floral-see-through-irregular-hem-long-flare-mini-dress-pink-s-130.webp?v=1735143482",
+      "position": 6,
+      "created_at": "2026-05-26T11:24:49.835Z"
+    },
+    {
+      "id": "img_zvfiito4x",
+      "product_id": "prod_gqp3flyov",
+      "shopify_image_id": "img_csv_igi199u03",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/lace-floral-see-through-irregular-hem-long-flare-mini-dress-pink-s-130.webp?v=1735143482",
+      "position": 6,
+      "created_at": "2026-05-26T11:24:49.847Z"
+    },
+    {
+      "id": "img_3wztl2u0a",
+      "product_id": "prod_gqp3flyov",
+      "shopify_image_id": "img_csv_rqsejlrho",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/lace-floral-see-through-irregular-hem-long-flare-mini-dress-175.webp?v=1735143458",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:49.862Z"
+    },
+    {
+      "id": "img_gb6gm55e3",
+      "product_id": "prod_gqp3flyov",
+      "shopify_image_id": "img_csv_w7cmzexp4",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/lace-floral-see-through-irregular-hem-long-flare-mini-dress-218.webp?v=1735143463",
+      "position": 2,
+      "created_at": "2026-05-26T11:24:49.876Z"
+    },
+    {
+      "id": "img_j81dchxie",
+      "product_id": "prod_gqp3flyov",
+      "shopify_image_id": "img_csv_7pzjcxska",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/lace-floral-see-through-irregular-hem-long-flare-mini-dress-925.webp?v=1735143468",
+      "position": 3,
+      "created_at": "2026-05-26T11:24:49.884Z"
+    },
+    {
+      "id": "img_9llipw9ck",
+      "product_id": "prod_gqp3flyov",
+      "shopify_image_id": "img_csv_d5job2pwg",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/lace-floral-see-through-irregular-hem-long-flare-mini-dress-187.webp?v=1735143473",
+      "position": 4,
+      "created_at": "2026-05-26T11:24:49.895Z"
+    },
+    {
+      "id": "img_gh3twlrua",
+      "product_id": "prod_gqp3flyov",
+      "shopify_image_id": "img_csv_ajv4a7z64",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/lace-floral-see-through-irregular-hem-long-flare-mini-dress-429.webp?v=1735143478",
+      "position": 5,
+      "created_at": "2026-05-26T11:24:49.906Z"
+    },
+    {
+      "id": "img_3hgrnhhdr",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_04h69ixh3",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-grey-s-975.webp?v=1735143439",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.011Z"
+    },
+    {
+      "id": "img_sm0qz3rcm",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_rpxndxbui",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-grey-s-975.webp?v=1735143439",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.016Z"
+    },
+    {
+      "id": "img_c13f6745x",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_c1l3wc47c",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-grey-s-975.webp?v=1735143439",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.024Z"
+    },
+    {
+      "id": "img_irdtndqq8",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_az82a861w",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-blue-s-350.webp?v=1735143444",
+      "position": 8,
+      "created_at": "2026-05-26T11:24:50.030Z"
+    },
+    {
+      "id": "img_hci7lbe6w",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_dxy406osg",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-blue-s-350.webp?v=1735143444",
+      "position": 8,
+      "created_at": "2026-05-26T11:24:50.041Z"
+    },
+    {
+      "id": "img_z4w5xq71d",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_315ren00l",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-blue-s-350.webp?v=1735143444",
+      "position": 8,
+      "created_at": "2026-05-26T11:24:50.047Z"
+    },
+    {
+      "id": "img_aiiq90c9q",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_a7ylwos3d",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-407.webp?v=1735143407",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:50.059Z"
+    },
+    {
+      "id": "img_ihjzhybn4",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_ga5qn4qxa",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-468.webp?v=1735143413",
+      "position": 2,
+      "created_at": "2026-05-26T11:24:50.064Z"
+    },
+    {
+      "id": "img_50acppx6j",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_8weo5h1mk",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-817.webp?v=1735143418",
+      "position": 3,
+      "created_at": "2026-05-26T11:24:50.073Z"
+    },
+    {
+      "id": "img_3ioipvco7",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_wxf5ak7xs",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-190.webp?v=1735143424",
+      "position": 4,
+      "created_at": "2026-05-26T11:24:50.078Z"
+    },
+    {
+      "id": "img_mw0mt4eu4",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_d85zj90qx",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-272.webp?v=1735143429",
+      "position": 5,
+      "created_at": "2026-05-26T11:24:50.085Z"
+    },
+    {
+      "id": "img_bp45ql4hk",
+      "product_id": "prod_6zoa2w4sm",
+      "shopify_image_id": "img_csv_08x16dma8",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-off-shoulder-tube-summer-sexy-ruched-irregular-mini-dress-895.webp?v=1735143435",
+      "position": 6,
+      "created_at": "2026-05-26T11:24:50.095Z"
+    },
+    {
+      "id": "img_z85kszmy9",
+      "product_id": "prod_hu0fcx2mq",
+      "shopify_image_id": "img_csv_gphshq5g7",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/off-shoulder-ruched-fashion-long-sleeve-irregular-neck-mini-dress-pink-s-975.webp?v=1735143369",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:50.176Z"
+    },
+    {
+      "id": "img_v8xhafcyr",
+      "product_id": "prod_hu0fcx2mq",
+      "shopify_image_id": "img_csv_hsek6u75u",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/off-shoulder-ruched-fashion-long-sleeve-irregular-neck-mini-dress-pink-s-975.webp?v=1735143369",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:50.199Z"
+    },
+    {
+      "id": "img_hap3365ie",
+      "product_id": "prod_hu0fcx2mq",
+      "shopify_image_id": "img_csv_73zl8bsdc",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/off-shoulder-ruched-fashion-long-sleeve-irregular-neck-mini-dress-pink-s-975.webp?v=1735143369",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:50.208Z"
+    },
+    {
+      "id": "img_5n2my4wyc",
+      "product_id": "prod_hu0fcx2mq",
+      "shopify_image_id": "img_csv_6wwy57k57",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/off-shoulder-ruched-fashion-long-sleeve-irregular-neck-mini-dress-pink-s-975.webp?v=1735143369",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:50.214Z"
+    },
+    {
+      "id": "img_t5f2vy8ty",
+      "product_id": "prod_hu0fcx2mq",
+      "shopify_image_id": "img_csv_ppxh76wnl",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/off-shoulder-ruched-fashion-long-sleeve-irregular-neck-mini-dress-205.webp?v=1735143375",
+      "position": 2,
+      "created_at": "2026-05-26T11:24:50.230Z"
+    },
+    {
+      "id": "img_ah8wywd7n",
+      "product_id": "prod_hu0fcx2mq",
+      "shopify_image_id": "img_csv_o5t1nlxi0",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/off-shoulder-ruched-fashion-long-sleeve-irregular-neck-mini-dress-455.webp?v=1735143381",
+      "position": 3,
+      "created_at": "2026-05-26T11:24:50.257Z"
+    },
+    {
+      "id": "img_2hjd725ao",
+      "product_id": "prod_hu0fcx2mq",
+      "shopify_image_id": "img_csv_awlsy1x1q",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/off-shoulder-ruched-fashion-long-sleeve-irregular-neck-mini-dress-294.webp?v=1735143386",
+      "position": 4,
+      "created_at": "2026-05-26T11:24:50.270Z"
+    },
+    {
+      "id": "img_nerlozeld",
+      "product_id": "prod_hu0fcx2mq",
+      "shopify_image_id": "img_csv_x5qujjct8",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/off-shoulder-ruched-fashion-long-sleeve-irregular-neck-mini-dress-516.webp?v=1735143390",
+      "position": 5,
+      "created_at": "2026-05-26T11:24:50.278Z"
+    },
+    {
+      "id": "img_zmq3ur29p",
+      "product_id": "prod_hu0fcx2mq",
+      "shopify_image_id": "img_csv_lg2eeffo5",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/off-shoulder-ruched-fashion-long-sleeve-irregular-neck-mini-dress-395.webp?v=1735143394",
+      "position": 6,
+      "created_at": "2026-05-26T11:24:50.283Z"
+    },
+    {
+      "id": "img_945yspchz",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_3mcxcn29u",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-black-s-664.webp?v=1735143331",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.345Z"
+    },
+    {
+      "id": "img_amtysm8fs",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_x42opdpzb",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-black-s-664.webp?v=1735143331",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.360Z"
+    },
+    {
+      "id": "img_ba0j5kmzu",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_y45m13or0",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-black-s-664.webp?v=1735143331",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.368Z"
+    },
+    {
+      "id": "img_4fmh4pcne",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_hb78mlz1i",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-pink-s-589.webp?v=1735143336",
+      "position": 8,
+      "created_at": "2026-05-26T11:24:50.379Z"
+    },
+    {
+      "id": "img_s51qph1hn",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_v0dgp9s5m",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-pink-s-589.webp?v=1735143336",
+      "position": 8,
+      "created_at": "2026-05-26T11:24:50.387Z"
+    },
+    {
+      "id": "img_22qq80zz6",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_w6zyslpgv",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-pink-s-589.webp?v=1735143336",
+      "position": 8,
+      "created_at": "2026-05-26T11:24:50.397Z"
+    },
+    {
+      "id": "img_wpd20qpcv",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_dsbxkly1e",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-149.webp?v=1735143304",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:50.405Z"
+    },
+    {
+      "id": "img_ffc0uuchy",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_35ro0f0lz",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-400.webp?v=1735143309",
+      "position": 2,
+      "created_at": "2026-05-26T11:24:50.412Z"
+    },
+    {
+      "id": "img_akgx9iqkb",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_hklwiath1",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-439.webp?v=1735143314",
+      "position": 3,
+      "created_at": "2026-05-26T11:24:50.423Z"
+    },
+    {
+      "id": "img_cw153yyxn",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_guy3m50ko",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-518.webp?v=1735143318",
+      "position": 4,
+      "created_at": "2026-05-26T11:24:50.431Z"
+    },
+    {
+      "id": "img_9we4m7gct",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_8jartxmw8",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-651.webp?v=1735143322",
+      "position": 5,
+      "created_at": "2026-05-26T11:24:50.444Z"
+    },
+    {
+      "id": "img_85n4nn103",
+      "product_id": "prod_wgor92wep",
+      "shopify_image_id": "img_csv_ylpsg36d4",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/flower-patchwork-sexy-halter-backless-off-shoulder-hollow-mini-dress-188.webp?v=1735143327",
+      "position": 6,
+      "created_at": "2026-05-26T11:24:50.453Z"
+    },
+    {
+      "id": "img_thxzhs673",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_1mf8tkx03",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-black-s-612.webp?v=1735143166",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.529Z"
+    },
+    {
+      "id": "img_j72onf2vn",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_h3dll81gb",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-black-s-612.webp?v=1735143166",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.540Z"
+    },
+    {
+      "id": "img_ylrjb1qy8",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_0z7j5ocxm",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-black-s-612.webp?v=1735143166",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.557Z"
+    },
+    {
+      "id": "img_qy3a5s6tr",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_nlfptc2bj",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-blue-s-236.webp?v=1735143172",
+      "position": 8,
+      "created_at": "2026-05-26T11:24:50.563Z"
+    },
+    {
+      "id": "img_avo3x2c5n",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_l846z2su4",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-blue-s-236.webp?v=1735143172",
+      "position": 8,
+      "created_at": "2026-05-26T11:24:50.572Z"
+    },
+    {
+      "id": "img_pvoiq18d7",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_4frv6ktw5",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-blue-s-236.webp?v=1735143172",
+      "position": 8,
+      "created_at": "2026-05-26T11:24:50.584Z"
+    },
+    {
+      "id": "img_byflausp6",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_819nywpbc",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-820.webp?v=1735143134",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:50.592Z"
+    },
+    {
+      "id": "img_q8jhbx26s",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_yellv02hx",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-327.webp?v=1735143139",
+      "position": 2,
+      "created_at": "2026-05-26T11:24:50.600Z"
+    },
+    {
+      "id": "img_oh764i1ro",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_rmymrrkfp",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-449.webp?v=1735143146",
+      "position": 3,
+      "created_at": "2026-05-26T11:24:50.608Z"
+    },
+    {
+      "id": "img_18mt9iqn8",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_oeubjv8xi",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-291.webp?v=1735143151",
+      "position": 4,
+      "created_at": "2026-05-26T11:24:50.617Z"
+    },
+    {
+      "id": "img_klhri45j7",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_ztxc1fw6s",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-430.webp?v=1735143156",
+      "position": 5,
+      "created_at": "2026-05-26T11:24:50.626Z"
+    },
+    {
+      "id": "img_f0vztj3g3",
+      "product_id": "prod_6crfngfmy",
+      "shopify_image_id": "img_csv_7praaamxy",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/mesh-see-through-ruffles-summer-party-clubwear-mini-dress-860.webp?v=1735143161",
+      "position": 6,
+      "created_at": "2026-05-26T11:24:50.635Z"
+    },
+    {
+      "id": "img_94y30gvn5",
+      "product_id": "prod_h0sz1zyhs",
+      "shopify_image_id": "img_csv_jhza0uztr",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-backless-irregular-hem-pleated-solid-mini-dress-white-s-569.webp?v=1735143118",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.690Z"
+    },
+    {
+      "id": "img_dcrkq3mc5",
+      "product_id": "prod_h0sz1zyhs",
+      "shopify_image_id": "img_csv_5wy3uaeh9",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-backless-irregular-hem-pleated-solid-mini-dress-white-s-569.webp?v=1735143118",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.702Z"
+    },
+    {
+      "id": "img_b4eac1xmp",
+      "product_id": "prod_h0sz1zyhs",
+      "shopify_image_id": "img_csv_rcoympsvu",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-backless-irregular-hem-pleated-solid-mini-dress-white-s-569.webp?v=1735143118",
+      "position": 7,
+      "created_at": "2026-05-26T11:24:50.710Z"
+    },
+    {
+      "id": "img_oovc1aili",
+      "product_id": "prod_h0sz1zyhs",
+      "shopify_image_id": "img_csv_q0rurt7i6",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-backless-irregular-hem-pleated-solid-mini-dress-681.webp?v=1735143088",
+      "position": 1,
+      "created_at": "2026-05-26T11:24:50.720Z"
+    },
+    {
+      "id": "img_ycoahyj6k",
+      "product_id": "prod_h0sz1zyhs",
+      "shopify_image_id": "img_csv_4g69eq3jh",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-backless-irregular-hem-pleated-solid-mini-dress-433.webp?v=1735143093",
+      "position": 2,
+      "created_at": "2026-05-26T11:24:50.730Z"
+    },
+    {
+      "id": "img_mrijpcki1",
+      "product_id": "prod_h0sz1zyhs",
+      "shopify_image_id": "img_csv_ryrdhhdg0",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-backless-irregular-hem-pleated-solid-mini-dress-482.webp?v=1735143098",
+      "position": 3,
+      "created_at": "2026-05-26T11:24:50.737Z"
+    },
+    {
+      "id": "img_26nrg7afi",
+      "product_id": "prod_h0sz1zyhs",
+      "shopify_image_id": "img_csv_5wdu1ar5r",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-backless-irregular-hem-pleated-solid-mini-dress-434.webp?v=1735143103",
+      "position": 4,
+      "created_at": "2026-05-26T11:24:50.747Z"
+    },
+    {
+      "id": "img_uujxmaucj",
+      "product_id": "prod_h0sz1zyhs",
+      "shopify_image_id": "img_csv_c992qfxca",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-backless-irregular-hem-pleated-solid-mini-dress-837.webp?v=1735143107",
+      "position": 5,
+      "created_at": "2026-05-26T11:24:50.756Z"
+    },
+    {
+      "id": "img_uk8e93hu5",
+      "product_id": "prod_h0sz1zyhs",
+      "shopify_image_id": "img_csv_zufyksx69",
+      "image_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/strapless-backless-irregular-hem-pleated-solid-mini-dress-388.webp?v=1735143112",
+      "position": 6,
+      "created_at": "2026-05-26T11:24:50.765Z"
+    }
+  ],
+  "video_scripts": [
+    {
+      "id": "scr_89fnq42ap",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_lns6jhmyk",
+      "hook_text": "Elevated craftsmanship. Designed for premium, quiet-luxury spaces.",
+      "storyboard": [
+        {
+          "scene": 1,
+          "duration": 5,
+          "visual": "Studio lighting macro focus displaying handmade organic terracotta clay.",
+          "audio": "Elegant quiet classical strings",
+          "captions": "Quiet luxury is in the fine details..."
+        },
+        {
+          "scene": 2,
+          "duration": 5,
+          "visual": "Sleek cinematic rotate showing the off-white textured finish.",
+          "audio": "Ambient synth swell",
+          "captions": "Meet the organic terracotta ribbed Aura Minimalist Ceramic Vase."
+        },
+        {
+          "scene": 3,
+          "duration": 5,
+          "visual": "Minimalist living room backplate showing natural soft lighting.",
+          "audio": "Warm harmonic resolution",
+          "captions": "Sensory textures, designed to endure. From $89."
+        }
+      ],
+      "cta_text": "Experience elevated simplicity. Tap the link to shop Aura.",
+      "created_at": "2026-05-24T22:26:38.368Z",
+      "updated_at": "2026-05-24T22:26:38.368Z"
+    },
+    {
+      "id": "scr_zc2yb9hu9",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_lns6jhmyk",
+      "hook_text": "Elevated craftsmanship. Designed for premium, quiet-luxury spaces.",
+      "storyboard": [
+        {
+          "scene": 1,
+          "duration": 5,
+          "visual": "Studio lighting macro focus displaying handmade organic terracotta clay.",
+          "audio": "Elegant quiet classical strings",
+          "captions": "Quiet luxury is in the fine details..."
+        },
+        {
+          "scene": 2,
+          "duration": 5,
+          "visual": "Sleek cinematic rotate showing the off-white textured finish.",
+          "audio": "Ambient synth swell",
+          "captions": "Meet the organic terracotta ribbed Aura Minimalist Ceramic Vase."
+        },
+        {
+          "scene": 3,
+          "duration": 5,
+          "visual": "Minimalist living room backplate showing natural soft lighting.",
+          "audio": "Warm harmonic resolution",
+          "captions": "Sensory textures, designed to endure. From $89."
+        }
+      ],
+      "cta_text": "Experience elevated simplicity. Tap the link to shop Aura.",
+      "created_at": "2026-05-24T22:34:53.787Z",
+      "updated_at": "2026-05-24T22:34:53.794Z"
+    },
+    {
+      "id": "scr_7akig7i1m",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_g5vtls9ux",
+      "hook_text": "Wait, I literally just found the perfect The Collection Snowboard: Oxygen for styling... 😭",
+      "storyboard": [
+        {
+          "scene": 1,
+          "duration": 4,
+          "visual": "UGC creator holds the The Collection Snowboard: Oxygen up to the camera, unboxing the premium eco-friendly paper packaging.",
+          "audio": "Soft ambient chill-hop beats",
+          "captions": "Wait, I literally just found the perfect The Collection Snowboard: Oxygen... 😭"
+        },
+        {
+          "scene": 2,
+          "duration": 4,
+          "visual": "Extreme close-up of the stitching, fabric texture, and premium tailored collar buttons.",
+          "audio": "Chill-hop continues with warm acoustic synth",
+          "captions": "Look at the quality of this fabric. It's so soft and thick!"
+        },
+        {
+          "scene": 3,
+          "duration": 4,
+          "visual": "UGC creator performs a styling sequence, showing a streetwear walk in standard outdoor lighting.",
+          "audio": "Rhythmic percussion build",
+          "captions": "Here is how it fits. Pockets are functional, and the cut is so flattering."
+        },
+        {
+          "scene": 4,
+          "duration": 3,
+          "visual": "Creator gestures, giving a thumbs up. Star rating overlay: 10/10 recommendation rating.",
+          "audio": "Snappy upbeat finish",
+          "captions": "Honestly a 10/10 staple for daily styling. Worth every single penny!"
+        }
+      ],
+      "cta_text": "Grab the The Collection Snowboard: Oxygen from the link below before it completely sells out! ✨",
+      "created_at": "2026-05-26T11:09:36.287Z",
+      "updated_at": "2026-05-26T11:09:36.287Z"
+    },
+    {
+      "id": "scr_b2gz7rbju",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_g5vtls9ux",
+      "hook_text": "Wait, I literally just found the perfect The Collection Snowboard: Oxygen for styling... 😭",
+      "storyboard": [
+        {
+          "scene": 1,
+          "duration": 4,
+          "visual": "UGC creator holds the The Collection Snowboard: Oxygen up to the camera, unboxing the premium eco-friendly paper packaging.",
+          "audio": "Soft ambient chill-hop beats",
+          "captions": "Wait, I literally just found the perfect The Collection Snowboard: Oxygen... 😭"
+        },
+        {
+          "scene": 2,
+          "duration": 4,
+          "visual": "Extreme close-up of the stitching, fabric texture, and premium tailored collar buttons.",
+          "audio": "Chill-hop continues with warm acoustic synth",
+          "captions": "Look at the quality of this fabric. It's so soft and thick!"
+        },
+        {
+          "scene": 3,
+          "duration": 4,
+          "visual": "UGC creator performs a styling sequence, showing a streetwear walk in standard outdoor lighting.",
+          "audio": "Rhythmic percussion build",
+          "captions": "Here is how it fits. Pockets are functional, and the cut is so flattering."
+        },
+        {
+          "scene": 4,
+          "duration": 3,
+          "visual": "Creator gestures, giving a thumbs up. Star rating overlay: 10/10 recommendation rating.",
+          "audio": "Snappy upbeat finish",
+          "captions": "Honestly a 10/10 staple for daily styling. Worth every single penny!"
+        }
+      ],
+      "cta_text": "Grab the The Collection Snowboard: Oxygen from the link below before it completely sells out! ✨",
+      "created_at": "2026-05-26T11:19:46.747Z",
+      "updated_at": "2026-05-26T11:19:46.747Z"
+    },
+    {
+      "id": "scr_5ag20eki9",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_gqp3flyov",
+      "hook_text": "Wait, I literally just found the perfect Lace Floral See Through Irregular Hem Long Flare Mini Dress for styling... 😭",
+      "storyboard": [
+        {
+          "scene": 1,
+          "duration": 4,
+          "visual": "UGC creator holds the Lace Floral See Through Irregular Hem Long Flare Mini Dress up to the camera, unboxing the premium eco-friendly paper packaging.",
+          "audio": "Soft ambient chill-hop beats",
+          "captions": "Wait, I literally just found the perfect Lace Floral See Through Irregular Hem Long Flare Mini Dress... 😭"
+        },
+        {
+          "scene": 2,
+          "duration": 4,
+          "visual": "Extreme close-up of the stitching, fabric texture, and premium tailored collar buttons.",
+          "audio": "Chill-hop continues with warm acoustic synth",
+          "captions": "Look at the quality of this fabric. It's so soft and thick!"
+        },
+        {
+          "scene": 3,
+          "duration": 4,
+          "visual": "UGC creator performs a styling sequence, showing a streetwear walk in standard outdoor lighting.",
+          "audio": "Rhythmic percussion build",
+          "captions": "Here is how it fits. Pockets are functional, and the cut is so flattering."
+        },
+        {
+          "scene": 4,
+          "duration": 3,
+          "visual": "Creator gestures, giving a thumbs up. Star rating overlay: 10/10 recommendation rating.",
+          "audio": "Snappy upbeat finish",
+          "captions": "Honestly a 10/10 staple for daily styling. Worth every single penny!"
+        }
+      ],
+      "cta_text": "Grab the Lace Floral See Through Irregular Hem Long Flare Mini Dress from the link below before it completely sells out! ✨",
+      "created_at": "2026-05-26T11:25:21.490Z",
+      "updated_at": "2026-05-26T11:25:21.490Z"
+    }
+  ],
+  "video_generations": [
+    {
+      "id": "gen_dm7bjl5er",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_g5vtls9ux",
+      "script_id": "scr_7akig7i1m",
+      "video_url": "https://assets.mixkit.co/videos/preview/mixkit-cosmetic-cream-in-a-glass-jar-42352-large.mp4",
+      "video_type": "tiktok_reel",
+      "engine": "kling",
+      "duration": 15,
+      "created_at": "2026-05-26T11:09:51.062Z"
+    },
+    {
+      "id": "gen_7pjzf3ob9",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_gqp3flyov",
+      "script_id": "scr_5ag20eki9",
+      "video_url": "https://assets.mixkit.co/videos/preview/mixkit-cup-of-coffee-with-beans-around-42343-large.mp4",
+      "video_type": "tiktok_reel",
+      "engine": "kling",
+      "duration": 15,
+      "created_at": "2026-05-26T11:25:45.711Z"
+    }
+  ],
+  "rendering_jobs": [
+    {
+      "id": "job_37d5o4r2u",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_lns6jhmyk",
+      "script_id": "scr_89fnq42ap",
+      "status": "queued",
+      "progress": 0,
+      "engine": "kling",
+      "video_type": "tiktok_reel",
+      "created_at": "2026-05-24T22:26:43.583Z",
+      "updated_at": "2026-05-24T22:26:43.583Z"
+    },
+    {
+      "id": "job_fmjxf29yk",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_lns6jhmyk",
+      "script_id": "scr_89fnq42ap",
+      "status": "queued",
+      "progress": 0,
+      "engine": "kling",
+      "video_type": "tiktok_reel",
+      "created_at": "2026-05-24T22:26:54.668Z",
+      "updated_at": "2026-05-24T22:26:54.668Z"
+    },
+    {
+      "id": "job_rbdoj74or",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_lns6jhmyk",
+      "script_id": "scr_zc2yb9hu9",
+      "status": "queued",
+      "progress": 0,
+      "engine": "kling",
+      "video_type": "tiktok_reel",
+      "created_at": "2026-05-24T22:35:03.253Z",
+      "updated_at": "2026-05-24T22:35:03.253Z"
+    },
+    {
+      "id": "job_kbnwq8jck",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_g5vtls9ux",
+      "script_id": "scr_7akig7i1m",
+      "status": "completed",
+      "progress": 100,
+      "engine": "kling",
+      "video_type": "tiktok_reel",
+      "created_at": "2026-05-26T11:09:40.993Z",
+      "updated_at": "2026-05-26T11:09:51.043Z"
+    },
+    {
+      "id": "job_dmk3zh74i",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_gqp3flyov",
+      "script_id": "scr_5ag20eki9",
+      "status": "completed",
+      "progress": 100,
+      "engine": "kling",
+      "video_type": "tiktok_reel",
+      "created_at": "2026-05-26T11:25:35.646Z",
+      "updated_at": "2026-05-26T11:25:45.693Z"
+    }
+  ],
+  "detected_trends": [
+    {
+      "id": "trend_1",
+      "platform": "tiktok",
+      "trend_name": "Industrial Drift Phonk Catwalks",
+      "aesthetic_type": "streetwear_phonk",
+      "sound_track": "Metamorphosis (Slowed & Reverb)",
+      "virality_score": 94.5,
+      "growth_rate": 18.2,
+      "description": "Hard-hitting streetwear transitions coupled with dark, urban alleyway strobes and drift phonk cowbells.",
+      "detected_at": "2026-05-26T11:34:31.531Z"
+    },
+    {
+      "id": "trend_2",
+      "platform": "instagram",
+      "trend_name": "Silent Editorial Luxury Walk",
+      "aesthetic_type": "runway_catwalk",
+      "sound_track": "Bespoke Parisian Haute Couture Strings",
+      "virality_score": 89.2,
+      "growth_rate": 12.4,
+      "description": "High-contrast studio lighting, elegant slow-motion models, and zero voiceover, letting luxury craftsmanship speak for itself.",
+      "detected_at": "2026-05-26T11:34:31.534Z"
+    },
+    {
+      "id": "trend_3",
+      "platform": "tiktok",
+      "trend_name": "ASMR Crisp Tapping Unboxings",
+      "aesthetic_type": "asmr_unboxing",
+      "sound_track": "Ambient White Noise Claps",
+      "virality_score": 91.8,
+      "growth_rate": 15.6,
+      "description": "Ultra close-up tactile interactions, finger tapping on cardboard packaging, and rich, rustling fabric textures.",
+      "detected_at": "2026-05-26T11:34:31.534Z"
+    }
+  ],
+  "product_trend_matches": [],
+  "ab_variants": [],
+  "performance_telemetry": [],
+  "video_projects": [],
+  "social_accounts": [
+    {
+      "id": "sa_1",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "platform": "instagram",
+      "account_name": "aurafashion_studio",
+      "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150&auto=format&fit=crop",
+      "status": "active",
+      "health_score": 99.2,
+      "scopes": [
+        "instagram_basic",
+        "instagram_content_publish"
+      ],
+      "connected_at": "2026-05-26T11:52:56.449Z"
+    },
+    {
+      "id": "sa_2",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "platform": "tiktok",
+      "account_name": "aura.style.tok",
+      "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop",
+      "status": "active",
+      "health_score": 97.8,
+      "scopes": [
+        "tiktok.video.upload",
+        "tiktok.user.info"
+      ],
+      "connected_at": "2026-05-26T11:52:56.451Z"
+    },
+    {
+      "id": "sa_3",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "platform": "pinterest",
+      "account_name": "Aura Minimalist Living",
+      "avatar_url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150&auto=format&fit=crop",
+      "status": "active",
+      "health_score": 100,
+      "scopes": [
+        "boards:read",
+        "pins:write"
+      ],
+      "connected_at": "2026-05-26T11:52:56.451Z"
+    },
+    {
+      "id": "sa_4",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "platform": "youtube",
+      "account_name": "Aura Lifestyle Shorts",
+      "avatar_url": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=150&auto=format&fit=crop",
+      "status": "expired",
+      "health_score": 85,
+      "scopes": [
+        "youtube.upload"
+      ],
+      "connected_at": "2026-04-26T11:52:56.451Z"
+    }
+  ],
+  "scheduled_posts": [
+    {
+      "id": "sp_1",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_lns6jhmyk",
+      "original_caption": "Minimal spaces need quiet luxury objects. Handcrafted with clay.",
+      "platform_captions": {
+        "instagram": "Minimal spaces need quiet luxury objects. Handcrafted with clay. ✨ #interiordesign #quietluxury #ceramicvase",
+        "tiktok": "Minimal spaces need quiet luxury objects... is this vase a vibe? 🤫📦 #asmrunboxing #satisfying #cozyhome",
+        "pinterest": "Styling the new minimalist ribbed ceramic vase for modern home decor."
+      },
+      "media_url": "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?q=80&w=600&auto=format&fit=crop",
+      "target_platforms": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "scheduled_time": "2026-05-25T13:30:00.000Z",
+      "status": "published",
+      "ai_timing_score": 96.5,
+      "created_at": "2026-05-23T11:52:56.451Z"
+    },
+    {
+      "id": "sp_2",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_9ppiti3hi",
+      "original_caption": "Work WFH setups deserve an absolute posture level up. Meet the Zen leather chair.",
+      "platform_captions": {
+        "instagram": "Upgrade your work setup with the premium leather Zen Chair. Back support redefined. 💼✨ #office #wfhsetup",
+        "tiktok": "POV: You stopped using basic chairs in 2026. Your back will thank you! ⚡💻 #wfh #chairreview #desksetup",
+        "youtube": "Work setups deserve a posture level up. Zen Chair out now. #shorts #desksetup #office"
+      },
+      "media_url": "https://images.unsplash.com/photo-1505797149-43b0069ec26b?q=80&w=600&auto=format&fit=crop",
+      "target_platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "scheduled_time": "2026-05-27T06:15:00.000Z",
+      "status": "queued",
+      "ai_timing_score": 94.2,
+      "created_at": "2026-05-26T11:52:56.451Z"
+    },
+    {
+      "id": "sp_3",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "product_id": "prod_gqp3flyov",
+      "original_caption": "catwalk vibes: wearing the irregular flare flare party mini dress this summer.",
+      "platform_captions": {
+        "instagram": "Straight from the catwalk: styling the new irregular flare party mini dress. ✨ #summerparty #luxurywear",
+        "tiktok": "POV: Finding the absolute perfect outfit for Friday night... 😭 dress is a literal cheat code! #outfitoftheday"
+      },
+      "media_url": "https://cdn.shopify.com/s/files/1/0572/1391/1111/files/lace-floral-see-through-irregular-hem-long-flare-mini-dress-175.webp?v=1735143458",
+      "target_platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "scheduled_time": "2026-05-28T14:00:00.000Z",
+      "status": "draft",
+      "ai_timing_score": 89,
+      "created_at": "2026-05-26T11:52:56.451Z"
+    }
+  ],
+  "published_posts": [
+    {
+      "id": "pub_1",
+      "post_id": "sp_1",
+      "platform": "instagram",
+      "external_post_id": "ig_post_1028372",
+      "external_url": "https://instagram.com/p/ig_post_1028372",
+      "impressions": 4890,
+      "clicks": 342,
+      "engagement": 782,
+      "published_at": "2026-05-25T13:30:00.000Z"
+    },
+    {
+      "id": "pub_2",
+      "post_id": "sp_1",
+      "platform": "tiktok",
+      "external_post_id": "tt_post_9381739",
+      "external_url": "https://tiktok.com/@aura.style.tok/video/9381739",
+      "impressions": 12450,
+      "clicks": 890,
+      "engagement": 2310,
+      "published_at": "2026-05-25T13:30:00.000Z"
+    }
+  ],
+  "publishing_queue": [],
+  "publishing_logs": [
+    {
+      "id": "log_1",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "post_id": "sp_1",
+      "action_type": "publish_attempt",
+      "platform": "instagram",
+      "log_level": "info",
+      "message": "Successfully rendered and uploaded video payload. API handshake returned 200 OK.",
+      "created_at": "2026-05-25T13:30:00.000Z"
+    },
+    {
+      "id": "log_2",
+      "store_id": "00000000-0000-0000-0000-000000000000",
+      "post_id": "sp_1",
+      "action_type": "publish_attempt",
+      "platform": "tiktok",
+      "log_level": "info",
+      "message": "Direct API reel publish succeeded. Video live index set successfully.",
+      "created_at": "2026-05-25T13:30:00.000Z"
+    }
+  ]
+}

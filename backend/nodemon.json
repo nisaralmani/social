@@ -1,0 +1,3 @@
+{
+  "ignore": ["**/*.json", "src/shopify_sandbox_db.json", "shopify_sandbox_db.json"]
+}

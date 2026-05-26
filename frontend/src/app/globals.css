@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #09090b;
+  --brand-slate: #ffffff;
+  --brand-card: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #09090b;
+  --popover: #ffffff;
+  --popover-foreground: #09090b;
+  --primary: #09090b;
+  --primary-foreground: #fafafa;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #18181b;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+  --accent: #f4f4f5;
+  --accent-foreground: #18181b;
+  --destructive: #ef4444;
+  --destructive-foreground: #fafafa;
+  --border: #e4e4e7;
+  --input: #e4e4e7;
+  --ring: #18181b;
+  --radius: 0.75rem;
+
+  --accent-glow: rgba(0, 0, 0, 0.01);
+  --border-color: #e4e4e7;
+  --card-background: #ffffff;
+  --glow-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+}
+
+.dark {
+  --background: #09090b;
+  --foreground: #fafafa;
+  --brand-slate: #09090b;
+  --brand-card: #18181b;
+  --card: #18181b;
+  --card-foreground: #fafafa;
+  --popover: #09090b;
+  --popover-foreground: #fafafa;
+  --primary: #fafafa;
+  --primary-foreground: #09090b;
+  --secondary: #27272a;
+  --secondary-foreground: #fafafa;
+  --muted: #27272a;
+  --muted-foreground: #a1a1aa;
+  --accent: #27272a;
+  --accent-foreground: #fafafa;
+  --destructive: #ef4444;
+  --destructive-foreground: #fafafa;
+  --border: #27272a;
+  --input: #27272a;
+  --ring: #d4d4d8;
+
+  --accent-glow: rgba(255, 255, 255, 0.02);
+  --border-color: #27272a;
+  --card-background: #121214;
+  --glow-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.3), 0 1px 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: 'Outfit', 'Inter', sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(244, 244, 245, 0.4) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(244, 244, 245, 0.4) 0px, transparent 50%);
+}
+
+.dark body {
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(24, 24, 27, 0.6) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(39, 39, 42, 0.3) 0px, transparent 50%);
+}
+
+/* Glassmorphism Styles (Frosted glass navigation headers) */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02);
+}
+
+.dark .glass-panel {
+  background: rgba(18, 18, 20, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Modern Minimalist Cards with smooth scale triggers */
+.glass-card {
+  background: var(--card-background);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--glow-shadow);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-card:hover {
+  border-color: #a1a1aa;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04), var(--glow-shadow);
+}
+
+.dark .glass-card:hover {
+  border-color: #52525b;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4), var(--glow-shadow);
+}
+
+/* Dynamic Gradient Borders (Refined to sleek tech highlights) */
+.gradient-border-wrap {
+  position: relative;
+  border-radius: 0.75rem;
+  background: linear-gradient(135deg, var(--border-color), #d4d4d8, var(--border-color));
+  padding: 1px;
+  transition: all 0.2s ease;
+}
+
+.gradient-border-wrap:hover {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.03);
+}
+
+.gradient-border-content {
+  background: var(--background);
+  border-radius: calc(0.75rem - 1px);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 99px;
+  transition: background 0.2s ease;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.16);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+/* Skeleton Loading Animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #f4f4f5 25%, #e4e4e7 50%, #f4f4f5 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+.dark .skeleton-shimmer {
+  background: linear-gradient(90deg, #18181b 25%, #27272a 50%, #18181b 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+/* Modern Spotlight Hover Glow Utility */
+.modern-glow-card {
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.modern-glow-card::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  background: radial-gradient(400px circle at var(--x, 0px) var(--y, 0px), rgba(9, 9, 11, 0.04), transparent 80%);
+  border-radius: inherit;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.dark .modern-glow-card::after {
+  background: radial-gradient(400px circle at var(--x, 0px) var(--y, 0px), rgba(255, 255, 255, 0.05), transparent 80%);
+}
+
+.modern-glow-card:hover::after {
+  opacity: 1;
+}
+
+/* AI Slideshow Animations */
+@keyframes kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  50% {
+    transform: scale(1.05) translate(-0.2%, -0.2%);
+  }
+  100% {
+    transform: scale(1) translate(0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenburns 16s ease-in-out infinite alternate;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Pulse Glow (Refined) */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.02);
+  }
+  50% {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.06);
+  }
+}
+
+.pulse-glow {
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
+/* Respect user prefers-reduced-motion setting */
+@media (prefers-reduced-motion: reduce) {
+  body, .glass-panel, .glass-card, .gradient-border-wrap, ::-webkit-scrollbar-thumb, .skeleton-shimmer, .modern-glow-card::after, .animate-ken-burns, .animate-fade-in-up, .animate-fade-in, .pulse-glow {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
